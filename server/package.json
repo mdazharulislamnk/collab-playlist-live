@@ -1,12 +1,12 @@
 {
-  "name": "collab-playlist-100-server",
+  "name": "collab-playlist-live-server",
   "version": "1.0.0",
   "private": true,
   "type": "commonjs",
   "scripts": {
     "dev": "nodemon server.js",
     "start": "node server.js",
-    "db:migrate": "prisma migrate dev",
+    "db:migrate": "prisma migrate deploy",
     "db:seed": "prisma db seed",
     "test": "jest --runInBand"
   },
@@ -15,7 +15,6 @@
   },
   "dependencies": {
     "@prisma/client": "^6.1.0",
-    "collab-playlist-100": "file:..",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.21.2",
